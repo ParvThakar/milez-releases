@@ -10,4 +10,4 @@ Practice everyday English through short lessons, quizzes, conversations, and a c
 
 The Windows installer is unsigned. Windows may show an unknown publisher warning.
 
-[Milez website](https://milez-desktop.vercel.app/) · [Release notes and notices](https://github.com/ParvThakar/milez-releases/releases/tag/v0.1.0-rc.4)
+[Milez website](https://milezverse.vercel.app/) · [Release notes and notices](https://github.com/ParvThakar/milez-releases/releases/tag/v0.1.0-rc.4)
